@@ -1,0 +1,6 @@
+{
+  "name": "CampusLedger DBMS",
+  "description": "Student and Course Registry DBMS demonstrating Create, Read, Update, and Delete operations backed by SQLite with a live SQL query log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
